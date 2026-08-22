@@ -1,0 +1,6 @@
+{
+  "name": "Uplink",
+  "description": "High-stakes cyberpunk hacking simulation game inspired by Uplink: Hacker Elite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
